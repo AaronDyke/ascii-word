@@ -1,0 +1,44 @@
+= Untitled Document
+:list-style: asterisk
+:heading-style: equals-prefix
+:indent-unit: 2
+:table-header: true
+
+= Title
+
+== Introduction
+
+Welcome to AsciiWord — a Word-like editor that saves natively as AsciiDoc.
+
+=== Features
+
+* Familiar Word-like interface
+* AsciiDoc source storage
+* Headings, lists, and tables
+
+. test
+
+
+
+|===
+|test |test |teast
+
+| | |
+| | |
+|===
+
+test2
+
+
+
+=== Quick Table
+
+|===
+|Feature |Status
+
+|Headings |Done
+|Lists |Done
+|Tables |Done
+|===
+
+
